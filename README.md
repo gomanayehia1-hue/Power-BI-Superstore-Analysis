@@ -53,6 +53,8 @@ The dashboard provides meaningful business insights through data visualization a
 - Business Intelligence
 - Data Storytelling
 
+##example
+https://github.com/gomanayehia1-hue/Power-BI-Superstore-Analysis/blob/main/Excutive%20overview%20superstore.png
 ---
 
 **Created by:** Gomana Yehia
